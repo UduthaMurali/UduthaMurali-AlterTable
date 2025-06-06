@@ -1,0 +1,1 @@
+alter table site_user add column lastname varchar(100);
